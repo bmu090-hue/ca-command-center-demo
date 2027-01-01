@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compliance Command Center — CA Practice OS</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <aside class="side">
+    <div class="brand">
+      <div class="logo">CC</div>
+      <div>
+        <b>Command Center</b>
+        <span>CA Practice OS</span>
+      </div>
+    </div>
+    <div class="nav-item" data-route="dashboard"><span class="ic">◉</span>Dashboard</div>
+    <div class="nav-item" data-route="compliance"><span class="ic">⚖</span>Filings</div>
+    <div class="nav-item" data-route="clients"><span class="ic">◫</span>Clients</div>
+    <div class="nav-item" data-route="documents"><span class="ic">✉</span>Documents</div>
+    <div class="nav-more" id="navMore" role="button" tabindex="0">More ▾</div>
+    <div class="nav-extra" id="navExtra">
+      <div class="nav-item" data-route="imports"><span class="ic">⇪</span>Import data</div>
+      <div class="nav-item" data-route="recon"><span class="ic">⇄</span>GST reconciliation</div>
+      <div class="nav-item" data-route="notices"><span class="ic">⚑</span>Notices</div>
+      <div class="nav-item" data-route="billing"><span class="ic">₹</span>Fees and profit</div>
+      <div class="nav-item" data-route="portal"><span class="ic">☺</span>Client portal</div>
+      <div class="nav-item" data-route="rulebook"><span class="ic">§</span>Rulebook</div>
+    </div>
+    <div class="nav-item" data-route="account" style="display:none;margin-top:auto;font-size:11.5px;color:var(--dim)"></div>
+    <div class="foot">
+      <span class="dot"></span><span id="live">checking…</span><br>
+      Every due date is computed from the law, never typed into a calendar.
+      <div id="resetWrap" style="display:none;margin-top:8px">
+        <button class="sm" id="resetDemo" style="width:100%">↺ Reset demo data</button>
+      </div>
+    </div>
+  </aside>
+  <main id="view"><div class="loader">Loading…</div></main>
+</div>
+<div class="modal" id="modal"><div class="sheet" id="sheet"></div></div>
+<script src="engine.js"></script>
+<script src="seed.js"></script>
+<script src="localapi.js"></script>
+<script src="app.js"></script>
+<script>window.localApi = window.localApi; /* static mode: api() auto-detects localApi */</script>
+</body>
+</html>
